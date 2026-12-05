@@ -1,0 +1,10 @@
+.venv/
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+mlp_digits.pt
+mlp_digits_meta.json
+rust_mlp/
+rust_data_mlp/
+rust_out_mlp/
